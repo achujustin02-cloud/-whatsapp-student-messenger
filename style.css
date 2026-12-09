@@ -1,0 +1,165 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6fa;
+  color: #172b3a;
+}
+
+header {
+  background: #102b46;
+  color: white;
+  text-align: center;
+  padding: 25px 12px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+  color: #c5dce9;
+}
+
+main {
+  width: 95%;
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 9px #00000012;
+}
+
+h2 {
+  font-size: 19px;
+  margin-top: 0;
+  color: #123b59;
+}
+
+button {
+  background: #087f8c;
+  color: white;
+  border: 0;
+  padding: 11px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin: 4px 3px;
+  font-weight: bold;
+}
+
+button:active {
+  opacity: 0.75;
+}
+
+.secondary {
+  background: #526779;
+}
+
+.success {
+  background: #16834a;
+}
+
+.danger {
+  background: #c0392b;
+}
+
+input[type="file"] {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bdcbd5;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.toolbar {
+  margin: 10px 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 650px;
+}
+
+th, td {
+  border-bottom: 1px solid #e1e8ed;
+  padding: 10px 7px;
+  text-align: left;
+}
+
+th {
+  background: #eaf2f6;
+}
+
+td input[type="text"] {
+  width: 100%;
+  min-width: 120px;
+  padding: 8px;
+  border: 1px solid #ccd7df;
+  border-radius: 5px;
+}
+
+.hint {
+  font-size: 13px;
+  color: #657786;
+  line-height: 1.5;
+}
+
+.send-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+#extractStatus {
+  color: #087f8c;
+  font-weight: bold;
+}
+
+#queueStatus {
+  font-weight: bold;
+  color: #123b59;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #687b89;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 94%;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  button {
+    font-size: 13px;
+  }
+}
